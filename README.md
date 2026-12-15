@@ -17,3 +17,14 @@ my-python-collection/
 ├── 04_Algorithms_Games/      # Logic & Fun: Ciphers, sequences, and games
 ├── 05_Utilities_Apps/        # Real-world: Simulators, validators, and converters
 ├── 06_OOP/                   # Object Oriented Programming: Explanation, Classes, Objects
+```
+
+## How to run
+
+```bash
+python path/to/script.py
+```
+
+## Author
+
+**Muhammad Rayasat** — [GitHub](https://github.com/MuhammadRayasat) · [LinkedIn](https://www.linkedin.com/in/MuhammadRayasat)
