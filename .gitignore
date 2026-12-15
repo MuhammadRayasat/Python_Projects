@@ -1,0 +1,9 @@
+# Credential files
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+*.key
+*.pem
+secrets.*
